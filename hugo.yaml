@@ -28,9 +28,9 @@ params:
     - name: github
       url: "https://github.com/Tyxiaoyou"
     - name: linkedin
-      url: "www.linkedin.com/in/ziwenwangqaq"
+      url: "https://www.linkedin.com/in/ziwenwangqaq"
     - name: email
-      url: "zwang578@connect.hkust-gz.edu.cn"
+      url: "mailto:zwang578@connect.hkust-gz.edu.cn"
 
 # Menu configuration (Top Right)
 menu:
