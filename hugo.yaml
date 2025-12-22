@@ -1,0 +1,46 @@
+baseURL: "https://Tyxiaoyou.github.io/"
+title: "Ziwen's Space"
+theme: ["PaperMod"]
+languageCode: "en"
+pagination:
+  pagerSize: 5
+
+params:
+  env: production
+  title: "Ziwen"
+  description: "Personal thoughts and life logs"
+  author: "Ziwen"
+  
+  # Styling
+  defaultTheme: auto
+  ShowReadingTime: true
+  ShowBreadCrumbs: true
+  ShowCodeCopyButtons: true
+
+  # Home-Info Mode (Main Entrance)
+  homeInfoParams:
+    Title: "Hi, I'm Ziwen 👋"
+    Content: >
+      Welcome to my digital garden. I write about technology, life, and everything in between.
+
+  # Social Links
+  socialIcons:
+    - name: github
+      url: "https://github.com/your-id"
+    - name: linkedin
+      url: "https://linkedin.com/in/your-id"
+    - name: email
+      url: "mailto:your@email.com"
+
+# Menu configuration (Top Right)
+menu:
+  main:
+    - name: Posts
+      url: posts
+      weight: 10
+    - name: Search
+      url: search
+      weight: 20
+    - name: Tags
+      url: tags
+      weight: 30
