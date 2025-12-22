@@ -26,21 +26,18 @@ params:
   # Social Links
   socialIcons:
     - name: github
-      url: "https://github.com/your-id"
+      url: "https://github.com/Tyxiaoyou"
     - name: linkedin
-      url: "https://linkedin.com/in/your-id"
+      url: "www.linkedin.com/in/ziwenwangqaq"
     - name: email
-      url: "mailto:your@email.com"
+      url: "zwang578@connect.hkust-gz.edu.cn"
 
 # Menu configuration (Top Right)
 menu:
   main:
     - name: Posts
-      url: posts
+      url: posts/
       weight: 10
-    - name: Search
-      url: search
+    - name: About Me
+      url: aboutme/
       weight: 20
-    - name: Tags
-      url: tags
-      weight: 30
