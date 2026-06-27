@@ -38,6 +38,9 @@ menu:
     - name: Posts
       url: posts/
       weight: 10
+    - name: Projects
+      url: projects/
+      weight: 15
     - name: About Me
       url: aboutme/
       weight: 20

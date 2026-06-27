@@ -1,0 +1,13 @@
+body {
+  background: var(--code-bg);
+}
+
+:root[data-theme="dark"] body {
+  background: var(--theme);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root[data-theme="auto"] body {
+    background: var(--theme);
+  }
+}
